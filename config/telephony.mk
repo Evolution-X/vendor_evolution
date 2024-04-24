@@ -17,8 +17,13 @@ PRODUCT_PACKAGES += \
     Stk
 
 # Default ringtone
+ifeq ($(WITH_GMS),true)
+PRODUCT_PRODUCT_PROPERTIES += \
+    ro.config.ringtone=The_next_adventure.ogg
+else
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.config.ringtone=Orion.ogg
+endif
 
 # Tethering - allow without requiring a provisioning app
 # (for devices that check this)
@@ -29,5 +34,8 @@ PRODUCT_PRODUCT_PROPERTIES += \
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.com.android.mobiledata=false
 
-# Inherit BCR
+# BCR
+TARGET_INCLUDE_BCR ?= true
+ifeq ($(TARGET_INCLUDE_BCR),true)
 $(call inherit-product, vendor/extras/bcr/bcr.mk)
+endif

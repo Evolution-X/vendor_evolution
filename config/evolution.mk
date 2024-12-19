@@ -1,7 +1,11 @@
 # Evolution X packages
 PRODUCT_PACKAGES += \
+    AxSandbox \
     BatteryStatsViewer \
-    EvoEgg
+    EvoEgg \
+    GameSpace \
+    OmniJaws \
+    OmniStyle
 
 PRODUCT_PACKAGES += \
     Updater

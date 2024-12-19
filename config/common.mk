@@ -327,8 +327,9 @@ PRODUCT_PRODUCT_PROPERTIES += \
     ro.surface_flinger.supports_background_blur=1
 endif
 
-# SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
+    AxSandbox \
+    GameSpace \
     Launcher3QuickStep \
     Settings \
     CarSystemUI \

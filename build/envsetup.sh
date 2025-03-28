@@ -1022,3 +1022,12 @@ function build_kernel() {
     chmod -x "${target_kernel_dir}/"*
     echo "Kernel build output copied to ${target_kernel_dir}/"
 }
+
+function generate_host_overrides() {
+    export BUILD_USERNAME=android-build
+    export BUILD_HOSTNAME=$(openssl rand -hex 6)
+    echo "BUILD_USERNAME=$BUILD_USERNAME"
+    echo "BUILD_HOSTNAME=$BUILD_HOSTNAME"
+}
+
+generate_host_overrides

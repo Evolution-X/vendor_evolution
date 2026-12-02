@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "cancel_zram_writeback_on_unfreeze"
+  state: ENABLED
+  permission: READ_ONLY
+}

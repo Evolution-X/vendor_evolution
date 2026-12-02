@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fix_redundant_notify_insets_changed"
+  state: ENABLED
+  permission: READ_ONLY
+}

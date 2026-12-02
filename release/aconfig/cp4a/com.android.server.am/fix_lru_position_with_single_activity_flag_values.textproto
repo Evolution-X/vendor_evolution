@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "fix_lru_position_with_single_activity"
+  state: ENABLED
+  permission: READ_ONLY
+}

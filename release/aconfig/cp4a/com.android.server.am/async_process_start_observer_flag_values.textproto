@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.server.am"
+  name: "async_process_start_observer"
+  state: ENABLED
+  permission: READ_ONLY
+}

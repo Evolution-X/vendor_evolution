@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "play_keyguard_sounds_in_flexiglass"
+  state: ENABLED
+  permission: READ_ONLY
+}

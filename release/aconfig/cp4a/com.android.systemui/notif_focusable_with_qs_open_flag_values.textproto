@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.systemui"
+  name: "notif_focusable_with_qs_open"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "keep_activity_visible_playing_transition"
+  state: ENABLED
+  permission: READ_ONLY
+}

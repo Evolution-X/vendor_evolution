@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.wm.shell"
+  name: "fix_split_screen_divider_visibility_state_computation"
+  state: ENABLED
+  permission: READ_ONLY
+}

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "always_create_root_task_for_dream"
+  state: ENABLED
+  permission: READ_ONLY
+}

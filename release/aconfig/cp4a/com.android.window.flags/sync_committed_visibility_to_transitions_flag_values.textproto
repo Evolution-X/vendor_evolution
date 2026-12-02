@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "sync_committed_visibility_to_transitions"
+  state: ENABLED
+  permission: READ_ONLY
+}

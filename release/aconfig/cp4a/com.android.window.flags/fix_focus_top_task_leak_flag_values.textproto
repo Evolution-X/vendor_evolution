@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.window.flags"
+  name: "fix_focus_top_task_leak"
+  state: ENABLED
+  permission: READ_ONLY
+}

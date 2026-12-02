@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.surfaceflinger.flags"
+  name: "no_release_on_noop_setbuffer"
+  state: ENABLED
+  permission: READ_ONLY
+}

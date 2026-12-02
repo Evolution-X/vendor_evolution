@@ -1,0 +1,6 @@
+flag_value {
+  package: "android.view.flags"
+  name: "cleanup_initial_touch_boost_on_detach"
+  state: ENABLED
+  permission: READ_ONLY
+}

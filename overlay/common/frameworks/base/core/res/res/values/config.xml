@@ -551,6 +551,12 @@
     <!-- Whether glanceable hub is enabled by default. -->
     <bool name="config_glanceableHubEnabledByDefault">true</bool>
 
+    <!-- Whether the App Lock feature should be enabled. -->
+    <bool name="config_enableAppLock">true</bool>
+
+    <!-- The help URL about the App Lock feature. -->
+    <string name="config_appLockHelpLink" translatable="false">https://support.google.com/android?p=app_lock</string>
+
     <!-- The default list of possible CMF Names|Style|ColorSource. This array can be
          overridden device-specific resources. A wildcard (fallback) must be supplied.
          Name   - Read from `ro.boot.hardware.color` sysprop. Fallback (*) required.

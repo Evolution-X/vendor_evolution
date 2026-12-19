@@ -2,12 +2,12 @@
 PRODUCT_PACKAGES += \
     AppDataBackup \
     AxSandbox \
-    AxThemeStore \
     BatteryStatsViewer \
     EvoEgg \
     GameSpace \
     OmniJaws \
-    OmniStyle
+    OmniStyle \
+    ThemeStore
 
 PRODUCT_PACKAGES += \
     Updater

@@ -1,0 +1,6 @@
+flag_value {
+  package: "com.android.graphics.hwui.flags"
+  name: "bigger_shader_cache"
+  state: ENABLED
+  permission: READ_ONLY
+}

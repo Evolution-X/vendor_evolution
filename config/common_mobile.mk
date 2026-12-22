@@ -80,3 +80,8 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 PRODUCT_PACKAGES += \
     ThemePicker \
     ThemesStub
+
+# Wi-Fi Display
+ifneq ($(TARGET_PROVIDES_WFD),true)
+$(call inherit-product, hardware/lineage/wfd/wfd.mk)
+endif

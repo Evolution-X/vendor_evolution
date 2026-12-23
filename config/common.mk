@@ -19,6 +19,22 @@ PRODUCT_PACKAGES += \
     SettingsGoogle \
     SystemUIGoogle
 
+PRODUCT_PACKAGES += \
+    SystemUIClocks-BigNum \
+    SystemUIClocks-Calligraphy \
+    SystemUIClocks-Growth \
+    SystemUIClocks-Inflate \
+    SystemUIClocks-Metro \
+    SystemUIClocks-NumOverlap \
+    SystemUIClocks-Weather
+
+PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += \
+    vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro \
+    vendor/unbundled_google/packages/SystemUIGoogle/overlay/no-rro
+PRODUCT_PACKAGE_OVERLAYS += \
+    vendor/unbundled_google/packages/SettingsGoogle/overlay/no-rro \
+    vendor/unbundled_google/packages/SystemUIGoogle/overlay/no-rro
+
 $(call inherit-product, vendor/pixel-style/config/common.mk)
 TARGET_INCLUDE_MOSEY ?= false
 TARGET_USES_MOSEY_NOPAUTH ?= false
@@ -128,11 +144,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     lineage-component-overrides.xml
 
-# Pixel lockscreen clock-face plugins (SystemUIClocks-*) imported from
-# stock BP4A (payload in packages/apps/SystemUIClocks). Generic SystemUI ClockProviderPlugins,
-# so ROM-wide rather than device-bound; user-build loading is enabled via
-# config_pluginAllowlist in vendor/lineage/overlay/common. if-exists so a device
-# without the prebuilt repo still builds.
+# Extra lockscreen clock plugins (Words, LMO). The Pixel ones come from SystemUIGoogle.
 $(call inherit-product-if-exists, packages/apps/SystemUIClocks/clocks.mk)
 
 # This is Lineage!

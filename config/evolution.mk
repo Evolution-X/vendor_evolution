@@ -1,12 +1,12 @@
 # Evolution X packages
 PRODUCT_PACKAGES += \
     AppDataBackup \
-    AxSandbox \
     BatteryStatsViewer \
     EvoEgg \
     GameSpace \
     OmniJaws \
     OmniStyle \
+    Sandbox \
     ThemeStore
 
 PRODUCT_PACKAGES += \
